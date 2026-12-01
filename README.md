@@ -8,7 +8,7 @@
 
 ### Open-Source Verification & Standards (`@LX8`)
 
-- [**LX8/tupa-epistemic-verifier**](https://github.com/LX8/tupa-epistemic-verifier) (`v0.4.0`, `GPL-3.0-or-later`, [DOI `10.5281/zenodo.24476044`](https://doi.org/10.5281/zenodo.24476044)) — Zero-dependency Rust / WebAssembly epistemic & biophysical verification engine: Lean 4 soundness-hole & statement-alignment scanner, `LogSumExp` / Tsallis-$q$ proper scoring, Vovk/CTW context-tree coding, Doyle non-monotonic JTMS (`0` zombie truths), offline synthetic-citation detection, and biomolecular lDDT-Cα / 3D physical-field severe testing.
+- [**LX8/tupa-epistemic-verifier**](https://github.com/LX8/tupa-epistemic-verifier) (`v0.5.1`, `GPL-3.0-or-later`, [DOI `10.5281/zenodo.24476044`](https://doi.org/10.5281/zenodo.24476044)) — Zero-dependency Rust / WebAssembly epistemic & biophysical verification engine: Lean 4 soundness-hole & statement-alignment scanner, `LogSumExp` / Tsallis-$q$ proper scoring, Vovk/CTW context-tree coding, Doyle non-monotonic JTMS (`0` zombie truths), offline synthetic-citation detection, and biomolecular lDDT-Cα / 3D physical-field severe testing.
 - [**LX8/aimem-open-spec**](https://github.com/LX8/aimem-open-spec) (`v0.1.0`, `GPL-3.0-or-later`, [DOI `10.5281/zenodo.24476260`](https://doi.org/10.5281/zenodo.24476260)) — Portable `aimem.envelope.v1` local AI memory standard, Popperian falsifier & DLP gate, and adaptive `FP32 -> Q8 -> Q4` quantization benchmark.
 
 ### Sovereign Local-First Software ([lx8labs.com](https://lx8labs.com))
@@ -26,3 +26,9 @@
 - **Open Research Index & Interactive 3D Companions:** [lx8labs.com/research](https://lx8labs.com/research/)
 
 📫 **Investors, Strategic Partners & Research Inquiries:** `hi@lx8labs.com` · [Investors & Partners Brief](https://lx8labs.com/investors/)
+
+### Quick Install via Homebrew
+
+```bash
+brew tap LX8/tap && brew install tupa-epistemic-verifier aimem-open-spec
+```
